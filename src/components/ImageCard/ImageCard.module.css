@@ -1,0 +1,41 @@
+.imageItem {
+  width: calc(100vw / 5 - 9.6px);
+  height: calc(100vw / 5 - 9.6px);
+
+  margin-right: 12px;
+  margin-bottom: 12px;
+  display: block;
+}
+.imageItem:nth-child(5n) {
+  margin-right: 0;
+}
+.imageItem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.imagesFlex {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+}
+.imageContainer {
+  width: 100%;
+  height: 100%;
+}
+@media (max-width: 768px) {
+  .imageItem {
+    width: calc(100vw / 3 - 8px);
+    height: calc(100vw / 3 - 8px);
+
+    margin-right: 12px;
+    margin-bottom: 12px;
+  }
+  .imageItem:nth-child(5n) {
+    margin-right: 12px;
+  }
+  .imageItem:nth-child(3n) {
+    margin-right: 0;
+  }
+}
