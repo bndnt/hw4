@@ -53,7 +53,9 @@ button:focus,
 button:focus-visible {
   outline: 4px auto -webkit-focus-ring-color;
 }
-
+.Overlay {
+  background-color: rgba(0, 0, 0, 0.5) !important;
+}
 @media (prefers-color-scheme: light) {
   :root {
     color: #213547;

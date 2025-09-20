@@ -70,9 +70,10 @@ function App() {
       )}
       {openModal && (
         <ImageModal
-          // openModal={openModal}
+          openModal={openModal}
           url={currentPhoto.url}
           alt={currentPhoto.alt}
+          closeModal={onCloseModal}
         />
       )}
     </div>
