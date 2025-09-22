@@ -1,6 +1,5 @@
 import css from "./SearchBar.module.css";
-
-const SearchBar = ({ onSubmit }) => {
+const SearchBar = ({ onSubmit, notify }) => {
   const handleSubmit = (e) => {
     e.preventDefault();
     const form = e.target;
@@ -17,7 +16,9 @@ const SearchBar = ({ onSubmit }) => {
           placeholder="Search images and photos"
           name="searchValue"
         />
-        <button type="submit">Search</button>
+        <button onClick={notify} type="submit">
+          Search
+        </button>
       </form>
     </header>
   );
